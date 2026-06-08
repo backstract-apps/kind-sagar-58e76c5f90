@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: kind-sagar-58e76c5f90-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: kind-sagar-58e76c5f90
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
